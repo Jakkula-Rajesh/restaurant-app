@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.app-conatiner {
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  min-height: 100vh;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0, 1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+.cart {
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+}
+.cart-icon {
+  width: 32px;
+  height: 32px;
+}
+.cart-count {
+  background: red;
+  color: #fff;
+  font-size: 14px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  margin-left: 5px;
+}
+.tabs {
+  display: flex;
+  overflow-x: auto;
+  background: #f9f9f9;
+  padding: 8px;
+}
+.tab {
+  background: transparent;
+  border: none;
+  margin: 0 10px;
+  font-size: 16px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.tab.active {
+  border-bottom: 2px solid #e74c3c;
+  font-weight: bold;
+}
+.dish-list {
+  padding: 15px;
+}
+
+.dish-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgb(0, 0, 0, 0.08);
+}
+.dish-info {
+  flex: 1;
+  margin-right: 15px;
+}
+.price {
+  font-weight: bold;
+  margin: 4px 0;
+}
+.desc {
+  font-size: 14px;
+  color: #666;
+}
+.customize {
+  font-size: 13px;
+  color: #e67e22;
+  margin: 5px 0;
+}
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+.qty-controls button {
+  background: #27ae60;
+  color: #fff;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.qty-controls span {
+  font-size: 16px;
+}
+.dish-card img {
+  width: 100px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+}
